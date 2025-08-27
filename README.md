@@ -20,7 +20,7 @@ supply, offering insights for investors, developers, and analysts.
 
 ## 📷 Screenshot
 
-![Dashboard Screenshot](power bi/power_bi_dashboard.png)
+![Dashboard Screenshot](power%20bi/power_bi_dashboard.png)
 
 ## 📂 Data Sources
 
