@@ -20,7 +20,7 @@ supply, offering insights for investors, developers, and analysts.
 
 ## 📷 Screenshot
 
-![Dashboard Screenshot](real-estate-project/power bi/power_bi_dashboard.png)
+![Dashboard Screenshot](power bi/power_bi_dashboard.png)
 
 ## 📂 Data Sources
 
